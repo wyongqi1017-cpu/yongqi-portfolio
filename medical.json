@@ -1,0 +1,169 @@
+{
+  "title": "医疗助手",
+  "pages": [
+    {
+      "src": "assets/medical/000.png",
+      "name": "首页"
+    },
+    {
+      "src": "assets/medical/001.png",
+      "name": "VIP"
+    },
+    {
+      "src": "assets/medical/002.png",
+      "name": "一键登录(1)"
+    },
+    {
+      "src": "assets/medical/003.png",
+      "name": "一键登录"
+    },
+    {
+      "src": "assets/medical/004.png",
+      "name": "专家问诊"
+    },
+    {
+      "src": "assets/medical/005.png",
+      "name": "专家问诊备份 3(1)"
+    },
+    {
+      "src": "assets/medical/006.png",
+      "name": "专家问诊备份 3"
+    },
+    {
+      "src": "assets/medical/007.png",
+      "name": "专家问诊费用支付(1)"
+    },
+    {
+      "src": "assets/medical/008.png",
+      "name": "专家问诊费用支付-提交中(1)"
+    },
+    {
+      "src": "assets/medical/009.png",
+      "name": "专家问诊费用支付-提交中"
+    },
+    {
+      "src": "assets/medical/010.png",
+      "name": "专家问诊费用支付"
+    },
+    {
+      "src": "assets/medical/011.png",
+      "name": "中医问诊(1)"
+    },
+    {
+      "src": "assets/medical/012.png",
+      "name": "中医问诊"
+    },
+    {
+      "src": "assets/medical/013.png",
+      "name": "医生个人中心"
+    },
+    {
+      "src": "assets/medical/014.png",
+      "name": "医生对话"
+    },
+    {
+      "src": "assets/medical/015.png",
+      "name": "医生简介(1)"
+    },
+    {
+      "src": "assets/medical/016.png",
+      "name": "医生简介"
+    },
+    {
+      "src": "assets/medical/017.png",
+      "name": "医生认证"
+    },
+    {
+      "src": "assets/medical/018.png",
+      "name": "医生认证1"
+    },
+    {
+      "src": "assets/medical/019.png",
+      "name": "医生认证2"
+    },
+    {
+      "src": "assets/medical/020.png",
+      "name": "家庭就诊人(1)"
+    },
+    {
+      "src": "assets/medical/021.png",
+      "name": "家庭就诊人"
+    },
+    {
+      "src": "assets/medical/022.png",
+      "name": "我的"
+    },
+    {
+      "src": "assets/medical/023.png",
+      "name": "我的医生"
+    },
+    {
+      "src": "assets/medical/024.png",
+      "name": "提交成功"
+    },
+    {
+      "src": "assets/medical/025.png",
+      "name": "添加患者(1)"
+    },
+    {
+      "src": "assets/medical/026.png",
+      "name": "添加患者"
+    },
+    {
+      "src": "assets/medical/027.png",
+      "name": "设置(1)"
+    },
+    {
+      "src": "assets/medical/028.png",
+      "name": "设置"
+    },
+    {
+      "src": "assets/medical/029.png",
+      "name": "评价医生(1)"
+    },
+    {
+      "src": "assets/medical/030.png",
+      "name": "评价医生"
+    },
+    {
+      "src": "assets/medical/031.png",
+      "name": "账号登录(1)"
+    },
+    {
+      "src": "assets/medical/032.png",
+      "name": "账号登录"
+    },
+    {
+      "src": "assets/medical/033.png",
+      "name": "输入验证码(1)"
+    },
+    {
+      "src": "assets/medical/034.png",
+      "name": "输入验证码"
+    },
+    {
+      "src": "assets/medical/035.png",
+      "name": "输入验证码备份"
+    },
+    {
+      "src": "assets/medical/036.png",
+      "name": "选择科室(1)"
+    },
+    {
+      "src": "assets/medical/037.png",
+      "name": "选择科室"
+    },
+    {
+      "src": "assets/medical/038.png",
+      "name": "陪诊师"
+    },
+    {
+      "src": "assets/medical/039.png",
+      "name": "陪诊服务"
+    },
+    {
+      "src": "assets/medical/040.png",
+      "name": "首页备份"
+    }
+  ]
+}

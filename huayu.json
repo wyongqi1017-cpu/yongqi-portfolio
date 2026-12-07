@@ -1,0 +1,329 @@
+{
+  "title": "华裕差旅",
+  "pages": [
+    {
+      "src": "assets/huayu/000.png",
+      "name": "首页备份 9"
+    },
+    {
+      "src": "assets/huayu/001.png",
+      "name": "01-启动页"
+    },
+    {
+      "src": "assets/huayu/002.png",
+      "name": "02-登录-未输入"
+    },
+    {
+      "src": "assets/huayu/003.png",
+      "name": "03-登录-已输入"
+    },
+    {
+      "src": "assets/huayu/004.png",
+      "name": "04-登录-验证码获取"
+    },
+    {
+      "src": "assets/huayu/005.png",
+      "name": "05-登录-验证码输入"
+    },
+    {
+      "src": "assets/huayu/006.png",
+      "name": "06-注册"
+    },
+    {
+      "src": "assets/huayu/007.png",
+      "name": "3搜索"
+    },
+    {
+      "src": "assets/huayu/008.png",
+      "name": "logo备份 10"
+    },
+    {
+      "src": "assets/huayu/009.png",
+      "name": "logo备份 11"
+    },
+    {
+      "src": "assets/huayu/010.png",
+      "name": "logo备份 12"
+    },
+    {
+      "src": "assets/huayu/011.png",
+      "name": "乘车信息-已填写"
+    },
+    {
+      "src": "assets/huayu/012.png",
+      "name": "乘车信息"
+    },
+    {
+      "src": "assets/huayu/013.png",
+      "name": "充值"
+    },
+    {
+      "src": "assets/huayu/014.png",
+      "name": "关于我们"
+    },
+    {
+      "src": "assets/huayu/015.png",
+      "name": "出发时间"
+    },
+    {
+      "src": "assets/huayu/016.png",
+      "name": "客服-消息对话"
+    },
+    {
+      "src": "assets/huayu/017.png",
+      "name": "常用乘客"
+    },
+    {
+      "src": "assets/huayu/018.png",
+      "name": "开具历史"
+    },
+    {
+      "src": "assets/huayu/019.png",
+      "name": "开具发票"
+    },
+    {
+      "src": "assets/huayu/020.png",
+      "name": "开具规则"
+    },
+    {
+      "src": "assets/huayu/021.png",
+      "name": "我的-未注册"
+    },
+    {
+      "src": "assets/huayu/022.png",
+      "name": "我的"
+    },
+    {
+      "src": "assets/huayu/023.png",
+      "name": "我的备份"
+    },
+    {
+      "src": "assets/huayu/024.png",
+      "name": "我的账户"
+    },
+    {
+      "src": "assets/huayu/025.png",
+      "name": "授权登录"
+    },
+    {
+      "src": "assets/huayu/026.png",
+      "name": "搜索-无结果"
+    },
+    {
+      "src": "assets/huayu/027.png",
+      "name": "搜索-有结果"
+    },
+    {
+      "src": "assets/huayu/028.png",
+      "name": "支付-微信支付跳转"
+    },
+    {
+      "src": "assets/huayu/029.png",
+      "name": "支付订单-微信支付-支付完成"
+    },
+    {
+      "src": "assets/huayu/030.png",
+      "name": "支付订单-微信支付跳转"
+    },
+    {
+      "src": "assets/huayu/031.png",
+      "name": "支付订单-微信支付输入密码"
+    },
+    {
+      "src": "assets/huayu/032.png",
+      "name": "机票查询"
+    },
+    {
+      "src": "assets/huayu/033.png",
+      "name": "机票查询—筛选 —起飞"
+    },
+    {
+      "src": "assets/huayu/034.png",
+      "name": "查询-筛选-航班偏好"
+    },
+    {
+      "src": "assets/huayu/035.png",
+      "name": "查询-筛选-航空公司"
+    },
+    {
+      "src": "assets/huayu/036.png",
+      "name": "查询-筛选机场"
+    },
+    {
+      "src": "assets/huayu/037.png",
+      "name": "查询—价格低备份"
+    },
+    {
+      "src": "assets/huayu/038.png",
+      "name": "查询—出发时间-按早到晚"
+    },
+    {
+      "src": "assets/huayu/039.png",
+      "name": "查询—日期选择"
+    },
+    {
+      "src": "assets/huayu/040.png",
+      "name": "查询—暂无信息"
+    },
+    {
+      "src": "assets/huayu/041.png",
+      "name": "消息对话备份"
+    },
+    {
+      "src": "assets/huayu/042.png",
+      "name": "添加乘客-已填写信息"
+    },
+    {
+      "src": "assets/huayu/043.png",
+      "name": "添加乘客-暂无查询到"
+    },
+    {
+      "src": "assets/huayu/044.png",
+      "name": "添加乘客-未填写信息"
+    },
+    {
+      "src": "assets/huayu/045.png",
+      "name": "添加乘客-未填写信息备份"
+    },
+    {
+      "src": "assets/huayu/046.png",
+      "name": "添加地址"
+    },
+    {
+      "src": "assets/huayu/047.png",
+      "name": "添加地址备份"
+    },
+    {
+      "src": "assets/huayu/048.png",
+      "name": "用车主页"
+    },
+    {
+      "src": "assets/huayu/049.png",
+      "name": "画板 1"
+    },
+    {
+      "src": "assets/huayu/050.png",
+      "name": "画板 6"
+    },
+    {
+      "src": "assets/huayu/051.png",
+      "name": "画板 8备份 2"
+    },
+    {
+      "src": "assets/huayu/052.png",
+      "name": "画板 8备份 3"
+    },
+    {
+      "src": "assets/huayu/053.png",
+      "name": "画板 8备份 5"
+    },
+    {
+      "src": "assets/huayu/054.png",
+      "name": "画板 8备份"
+    },
+    {
+      "src": "assets/huayu/055.png",
+      "name": "立即充值"
+    },
+    {
+      "src": "assets/huayu/056.png",
+      "name": "立即充值备份 2"
+    },
+    {
+      "src": "assets/huayu/057.png",
+      "name": "立即充值备份 3"
+    },
+    {
+      "src": "assets/huayu/058.png",
+      "name": "立即预约"
+    },
+    {
+      "src": "assets/huayu/059.png",
+      "name": "订单-全部订单"
+    },
+    {
+      "src": "assets/huayu/060.png",
+      "name": "订单-待支付"
+    },
+    {
+      "src": "assets/huayu/061.png",
+      "name": "订单-暂无订单"
+    },
+    {
+      "src": "assets/huayu/062.png",
+      "name": "订单-订单删除"
+    },
+    {
+      "src": "assets/huayu/063.png",
+      "name": "订单-订单状态"
+    },
+    {
+      "src": "assets/huayu/064.png",
+      "name": "选择下车"
+    },
+    {
+      "src": "assets/huayu/065.png",
+      "name": "选择取件地址"
+    },
+    {
+      "src": "assets/huayu/066.png",
+      "name": "选择地图"
+    },
+    {
+      "src": "assets/huayu/067.png",
+      "name": "预约-未填信息"
+    },
+    {
+      "src": "assets/huayu/068.png",
+      "name": "预订-添加乘客-已选中"
+    },
+    {
+      "src": "assets/huayu/069.png",
+      "name": "预订-添加乘客-未选中"
+    },
+    {
+      "src": "assets/huayu/070.png",
+      "name": "预订-添加乘客"
+    },
+    {
+      "src": "assets/huayu/071.png",
+      "name": "预订"
+    },
+    {
+      "src": "assets/huayu/072.png",
+      "name": "预订添加乘客"
+    },
+    {
+      "src": "assets/huayu/073.png",
+      "name": "预订添加乘客备份 2"
+    },
+    {
+      "src": "assets/huayu/074.png",
+      "name": "预订添加乘客备份"
+    },
+    {
+      "src": "assets/huayu/075.png",
+      "name": "预订订单详情-确认"
+    },
+    {
+      "src": "assets/huayu/076.png",
+      "name": "飞机时间-价格"
+    },
+    {
+      "src": "assets/huayu/077.png",
+      "name": "飞机时间-规则说明-全页"
+    },
+    {
+      "src": "assets/huayu/078.png",
+      "name": "飞机时间-规则说明-行李规定"
+    },
+    {
+      "src": "assets/huayu/079.png",
+      "name": "飞机时间-规则说明-退票说明"
+    },
+    {
+      "src": "assets/huayu/080.png",
+      "name": "首页备份 7"
+    }
+  ]
+}

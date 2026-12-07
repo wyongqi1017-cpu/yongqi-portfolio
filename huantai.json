@@ -1,0 +1,25 @@
+{
+  "title": "环态回收",
+  "pages": [
+    {
+      "src": "assets/huantai/000.png",
+      "name": "首页1"
+    },
+    {
+      "src": "assets/huantai/001.png",
+      "name": "个人中心"
+    },
+    {
+      "src": "assets/huantai/002.png",
+      "name": "商城"
+    },
+    {
+      "src": "assets/huantai/003.png",
+      "name": "手机数码"
+    },
+    {
+      "src": "assets/huantai/004.png",
+      "name": "投放"
+    }
+  ]
+}

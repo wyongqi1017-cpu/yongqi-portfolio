@@ -1,0 +1,137 @@
+{
+  "title": "垃圾分类",
+  "pages": [
+    {
+      "src": "assets/recycling/000.png",
+      "name": "首页 副本"
+    },
+    {
+      "src": "assets/recycling/001.png",
+      "name": "上门回收订单备份 2 副本"
+    },
+    {
+      "src": "assets/recycling/002.png",
+      "name": "上门回收订单备份 3 副本"
+    },
+    {
+      "src": "assets/recycling/003.png",
+      "name": "上门回收订单备份 4 副本"
+    },
+    {
+      "src": "assets/recycling/004.png",
+      "name": "上门回收订单备份 5 副本"
+    },
+    {
+      "src": "assets/recycling/005.png",
+      "name": "上门回收订单备份 副本"
+    },
+    {
+      "src": "assets/recycling/006.png",
+      "name": "个人中心备份 2 副本"
+    },
+    {
+      "src": "assets/recycling/007.png",
+      "name": "删除地址弹窗 副本"
+    },
+    {
+      "src": "assets/recycling/008.png",
+      "name": "删除地址提示 副本"
+    },
+    {
+      "src": "assets/recycling/009.png",
+      "name": "回收员 副本"
+    },
+    {
+      "src": "assets/recycling/010.png",
+      "name": "家电回收 副本"
+    },
+    {
+      "src": "assets/recycling/011.png",
+      "name": "家电回收备份 副本"
+    },
+    {
+      "src": "assets/recycling/012.png",
+      "name": "弹窗1 副本"
+    },
+    {
+      "src": "assets/recycling/013.png",
+      "name": "弹窗2 副本"
+    },
+    {
+      "src": "assets/recycling/014.png",
+      "name": "我的资源币 副本"
+    },
+    {
+      "src": "assets/recycling/015.png",
+      "name": "添加地址 副本"
+    },
+    {
+      "src": "assets/recycling/016.png",
+      "name": "添加地址-信息 副本"
+    },
+    {
+      "src": "assets/recycling/017.png",
+      "name": "添加地址-信息备份 副本"
+    },
+    {
+      "src": "assets/recycling/018.png",
+      "name": "添加地址备份 副本"
+    },
+    {
+      "src": "assets/recycling/019.png",
+      "name": "管理首页 副本"
+    },
+    {
+      "src": "assets/recycling/020.png",
+      "name": "综合指南 副本"
+    },
+    {
+      "src": "assets/recycling/021.png",
+      "name": "综合指南-投递指南 副本"
+    },
+    {
+      "src": "assets/recycling/022.png",
+      "name": "综合指南备份 副本"
+    },
+    {
+      "src": "assets/recycling/023.png",
+      "name": "编辑取件地址 副本"
+    },
+    {
+      "src": "assets/recycling/024.png",
+      "name": "衣服回收 副本"
+    },
+    {
+      "src": "assets/recycling/025.png",
+      "name": "衣服回收备份 2 副本"
+    },
+    {
+      "src": "assets/recycling/026.png",
+      "name": "选择取件地址 副本"
+    },
+    {
+      "src": "assets/recycling/027.png",
+      "name": "选择取件地址-信息 副本"
+    },
+    {
+      "src": "assets/recycling/028.png",
+      "name": "预约上门 副本"
+    },
+    {
+      "src": "assets/recycling/029.png",
+      "name": "预约取件-信息 副本"
+    },
+    {
+      "src": "assets/recycling/030.png",
+      "name": "预约取件备份 3 副本"
+    },
+    {
+      "src": "assets/recycling/031.png",
+      "name": "预约取件备份 副本"
+    },
+    {
+      "src": "assets/recycling/032.png",
+      "name": "首页-登陆 副本"
+    }
+  ]
+}

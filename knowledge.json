@@ -1,0 +1,77 @@
+{
+  "title": "知识星球",
+  "pages": [
+    {
+      "src": "assets/knowledge/000.png",
+      "name": "知识星球"
+    },
+    {
+      "src": "assets/knowledge/001.png",
+      "name": "我的缓存"
+    },
+    {
+      "src": "assets/knowledge/002.png",
+      "name": "搜索结果"
+    },
+    {
+      "src": "assets/knowledge/003.png",
+      "name": "直播页面 -聊天室"
+    },
+    {
+      "src": "assets/knowledge/004.png",
+      "name": "直播页面 -课程资料"
+    },
+    {
+      "src": "assets/knowledge/005.png",
+      "name": "直播页面-详情"
+    },
+    {
+      "src": "assets/knowledge/006.png",
+      "name": "直播页面资料详情"
+    },
+    {
+      "src": "assets/knowledge/007.png",
+      "name": "直播页面资料详情备份"
+    },
+    {
+      "src": "assets/knowledge/008.png",
+      "name": "知识星球分类"
+    },
+    {
+      "src": "assets/knowledge/009.png",
+      "name": "联系客服"
+    },
+    {
+      "src": "assets/knowledge/010.png",
+      "name": "视频专栏-更多"
+    },
+    {
+      "src": "assets/knowledge/011.png",
+      "name": "视频专栏-目录"
+    },
+    {
+      "src": "assets/knowledge/012.png",
+      "name": "视频专栏-评价"
+    },
+    {
+      "src": "assets/knowledge/013.png",
+      "name": "视频专栏-课程信息"
+    },
+    {
+      "src": "assets/knowledge/014.png",
+      "name": "视频专栏-资料"
+    },
+    {
+      "src": "assets/knowledge/015.png",
+      "name": "详情-页面"
+    },
+    {
+      "src": "assets/knowledge/016.png",
+      "name": "选择缓存"
+    },
+    {
+      "src": "assets/knowledge/017.png",
+      "name": "选择缓存备份"
+    }
+  ]
+}

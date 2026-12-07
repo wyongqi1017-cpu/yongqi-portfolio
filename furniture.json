@@ -1,0 +1,57 @@
+{
+  "title": "家居电商小程序",
+  "pages": [
+    {
+      "src": "assets/furniture/000.png",
+      "name": "首页_款式1"
+    },
+    {
+      "src": "assets/furniture/001.png",
+      "name": "分类"
+    },
+    {
+      "src": "assets/furniture/002.png",
+      "name": "分类_详细信息"
+    },
+    {
+      "src": "assets/furniture/003.png",
+      "name": "启动页1"
+    },
+    {
+      "src": "assets/furniture/004.png",
+      "name": "启动页2"
+    },
+    {
+      "src": "assets/furniture/005.png",
+      "name": "启动页3"
+    },
+    {
+      "src": "assets/furniture/006.png",
+      "name": "收藏_款式"
+    },
+    {
+      "src": "assets/furniture/007.png",
+      "name": "欢迎页"
+    },
+    {
+      "src": "assets/furniture/008.png",
+      "name": "登录"
+    },
+    {
+      "src": "assets/furniture/009.png",
+      "name": "菜单"
+    },
+    {
+      "src": "assets/furniture/010.png",
+      "name": "首页_款式2"
+    },
+    {
+      "src": "assets/furniture/011.png",
+      "name": "首页_款式3"
+    },
+    {
+      "src": "assets/furniture/012.png",
+      "name": "首页_款式4"
+    }
+  ]
+}

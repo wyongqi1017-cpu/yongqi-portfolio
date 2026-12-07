@@ -1,0 +1,365 @@
+{
+  "title": "家政服务",
+  "pages": [
+    {
+      "src": "assets/housekeeping/000.png",
+      "name": "家政服务首页"
+    },
+    {
+      "src": "assets/housekeeping/001.png",
+      "name": "个人中心 - 1"
+    },
+    {
+      "src": "assets/housekeeping/002.png",
+      "name": "个人中心 -到家服务"
+    },
+    {
+      "src": "assets/housekeeping/003.png",
+      "name": "买房"
+    },
+    {
+      "src": "assets/housekeeping/004.png",
+      "name": "优惠券-已使用"
+    },
+    {
+      "src": "assets/housekeeping/005.png",
+      "name": "优惠券-已失效"
+    },
+    {
+      "src": "assets/housekeeping/006.png",
+      "name": "优惠券-未使用"
+    },
+    {
+      "src": "assets/housekeeping/007.png",
+      "name": "优惠券-登录"
+    },
+    {
+      "src": "assets/housekeeping/008.png",
+      "name": "保姆月嫂"
+    },
+    {
+      "src": "assets/housekeeping/009.png",
+      "name": "冰箱维修"
+    },
+    {
+      "src": "assets/housekeeping/010.png",
+      "name": "出售出租-选中"
+    },
+    {
+      "src": "assets/housekeeping/011.png",
+      "name": "出售出租"
+    },
+    {
+      "src": "assets/housekeeping/012.png",
+      "name": "出租"
+    },
+    {
+      "src": "assets/housekeeping/013.png",
+      "name": "分类 "
+    },
+    {
+      "src": "assets/housekeeping/014.png",
+      "name": "卖房"
+    },
+    {
+      "src": "assets/housekeeping/015.png",
+      "name": "地址搜索"
+    },
+    {
+      "src": "assets/housekeeping/016.png",
+      "name": "地址管理"
+    },
+    {
+      "src": "assets/housekeeping/017.png",
+      "name": "壁挂炉维修／安装"
+    },
+    {
+      "src": "assets/housekeeping/018.png",
+      "name": "家政订单列表"
+    },
+    {
+      "src": "assets/housekeeping/019.png",
+      "name": "家电维修(1)"
+    },
+    {
+      "src": "assets/housekeeping/020.png",
+      "name": "家电维修"
+    },
+    {
+      "src": "assets/housekeeping/021.png",
+      "name": "家电维修空调冰箱洗衣机"
+    },
+    {
+      "src": "assets/housekeeping/022.png",
+      "name": "常见问题"
+    },
+    {
+      "src": "assets/housekeeping/023.png",
+      "name": "常见问题备份 2"
+    },
+    {
+      "src": "assets/housekeeping/024.png",
+      "name": "常见问题备份"
+    },
+    {
+      "src": "assets/housekeeping/025.png",
+      "name": "开锁"
+    },
+    {
+      "src": "assets/housekeeping/026.png",
+      "name": "开锁备份 2"
+    },
+    {
+      "src": "assets/housekeeping/027.png",
+      "name": "开锁备份"
+    },
+    {
+      "src": "assets/housekeeping/028.png",
+      "name": "我的咨询"
+    },
+    {
+      "src": "assets/housekeeping/029.png",
+      "name": "我的评价"
+    },
+    {
+      "src": "assets/housekeeping/030.png",
+      "name": "我的预约"
+    },
+    {
+      "src": "assets/housekeeping/031.png",
+      "name": "抽油烟机"
+    },
+    {
+      "src": "assets/housekeeping/032.png",
+      "name": "搬入地址-填写"
+    },
+    {
+      "src": "assets/housekeeping/033.png",
+      "name": "搬入地址"
+    },
+    {
+      "src": "assets/housekeeping/034.png",
+      "name": "搬出地址-填写"
+    },
+    {
+      "src": "assets/housekeeping/035.png",
+      "name": "搬出地址"
+    },
+    {
+      "src": "assets/housekeeping/036.png",
+      "name": "搬家"
+    },
+    {
+      "src": "assets/housekeeping/037.png",
+      "name": "擦玻璃-服务内容"
+    },
+    {
+      "src": "assets/housekeeping/038.png",
+      "name": "擦玻璃"
+    },
+    {
+      "src": "assets/housekeeping/039.png",
+      "name": "新建地址"
+    },
+    {
+      "src": "assets/housekeeping/040.png",
+      "name": "日常清洁"
+    },
+    {
+      "src": "assets/housekeeping/041.png",
+      "name": "服务内容"
+    },
+    {
+      "src": "assets/housekeeping/042.png",
+      "name": "服务内容备份 6"
+    },
+    {
+      "src": "assets/housekeeping/043.png",
+      "name": "服务内容备份"
+    },
+    {
+      "src": "assets/housekeeping/044.png",
+      "name": "服务标准"
+    },
+    {
+      "src": "assets/housekeeping/045.png",
+      "name": "服务须知"
+    },
+    {
+      "src": "assets/housekeeping/046.png",
+      "name": "服务须知备份 10"
+    },
+    {
+      "src": "assets/housekeeping/047.png",
+      "name": "服务须知备份 2"
+    },
+    {
+      "src": "assets/housekeeping/048.png",
+      "name": "服务须知备份 4"
+    },
+    {
+      "src": "assets/housekeeping/049.png",
+      "name": "服务须知备份 5"
+    },
+    {
+      "src": "assets/housekeeping/050.png",
+      "name": "服务须知备份 6"
+    },
+    {
+      "src": "assets/housekeeping/051.png",
+      "name": "服务须知备份 7"
+    },
+    {
+      "src": "assets/housekeeping/052.png",
+      "name": "服务须知备份 8"
+    },
+    {
+      "src": "assets/housekeeping/053.png",
+      "name": "服务须知备份 9"
+    },
+    {
+      "src": "assets/housekeeping/054.png",
+      "name": "油烟机维修"
+    },
+    {
+      "src": "assets/housekeeping/055.png",
+      "name": "洗衣机维修"
+    },
+    {
+      "src": "assets/housekeeping/056.png",
+      "name": "深度清洁"
+    },
+    {
+      "src": "assets/housekeeping/057.png",
+      "name": "热水器"
+    },
+    {
+      "src": "assets/housekeeping/058.png",
+      "name": "燃气灶维修／安装"
+    },
+    {
+      "src": "assets/housekeeping/059.png",
+      "name": "电视维修"
+    },
+    {
+      "src": "assets/housekeeping/060.png",
+      "name": "确认订单-支付选择"
+    },
+    {
+      "src": "assets/housekeeping/061.png",
+      "name": "确认订单-支付选择备份"
+    },
+    {
+      "src": "assets/housekeeping/062.png",
+      "name": "确认订单-时间选择"
+    },
+    {
+      "src": "assets/housekeeping/063.png",
+      "name": "确认订单-服务选择"
+    },
+    {
+      "src": "assets/housekeeping/064.png",
+      "name": "确认订单-服务选择备份 2"
+    },
+    {
+      "src": "assets/housekeeping/065.png",
+      "name": "确认订单-服务选择备份 3"
+    },
+    {
+      "src": "assets/housekeeping/066.png",
+      "name": "确认订单-服务选择备份"
+    },
+    {
+      "src": "assets/housekeeping/067.png",
+      "name": "确认订单-选择服务"
+    },
+    {
+      "src": "assets/housekeeping/068.png",
+      "name": "确认订单"
+    },
+    {
+      "src": "assets/housekeeping/069.png",
+      "name": "确认订单备份"
+    },
+    {
+      "src": "assets/housekeeping/070.png",
+      "name": "租房"
+    },
+    {
+      "src": "assets/housekeeping/071.png",
+      "name": "空调加氟(1)"
+    },
+    {
+      "src": "assets/housekeeping/072.png",
+      "name": "空调加氟(2)"
+    },
+    {
+      "src": "assets/housekeeping/073.png",
+      "name": "空调加氟(3)"
+    },
+    {
+      "src": "assets/housekeeping/074.png",
+      "name": "空调加氟"
+    },
+    {
+      "src": "assets/housekeeping/075.png",
+      "name": "空调加氟备份"
+    },
+    {
+      "src": "assets/housekeeping/076.png",
+      "name": "空调移机(1)"
+    },
+    {
+      "src": "assets/housekeeping/077.png",
+      "name": "空调移机(2)"
+    },
+    {
+      "src": "assets/housekeeping/078.png",
+      "name": "空调移机"
+    },
+    {
+      "src": "assets/housekeeping/079.png",
+      "name": "空调移机备份 2"
+    },
+    {
+      "src": "assets/housekeeping/080.png",
+      "name": "空调移机备份 3"
+    },
+    {
+      "src": "assets/housekeeping/081.png",
+      "name": "空调移机备份"
+    },
+    {
+      "src": "assets/housekeeping/082.png",
+      "name": "空调维修"
+    },
+    {
+      "src": "assets/housekeeping/083.png",
+      "name": "管道疏通"
+    },
+    {
+      "src": "assets/housekeeping/084.png",
+      "name": "管道疏通备份 2"
+    },
+    {
+      "src": "assets/housekeeping/085.png",
+      "name": "管道疏通备份 3"
+    },
+    {
+      "src": "assets/housekeeping/086.png",
+      "name": "管道疏通备份"
+    },
+    {
+      "src": "assets/housekeeping/087.png",
+      "name": "评价"
+    },
+    {
+      "src": "assets/housekeeping/088.png",
+      "name": "首页1"
+    },
+    {
+      "src": "assets/housekeeping/089.png",
+      "name": "首页2"
+    }
+  ]
+}
